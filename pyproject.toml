@@ -1,0 +1,17 @@
+[project]
+name = "pac-man"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "psilva-p", email = "psilva-p@student.42lisboa.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pac-man = "pac_man:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
